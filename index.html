@@ -8,12 +8,16 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
-  :root { --lartesia: 15.37vw; }
+  :root { --lartesia: 94px; }
 
   body {
     font-family: Inter, Arial, sans-serif;
     background: #f4f1ea;
     color: #3d5a4c;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
   }
   a { color: inherit; text-decoration: none; }
 
@@ -21,11 +25,11 @@
   header {
     display: flex;
     align-items: center;
+    align-content: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    align-content: center;
     gap: 16px;
-    height: var(--lartesia);
+    min-height: var(--lartesia);
     padding: 0 5%;
     font-weight: 600;
   }
@@ -38,37 +42,38 @@
 
   /* HERO */
   main {
-    aspect-ratio: 1366 / 450;
+    flex: 1;
+    min-height: 460px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 0 20px;
+    padding: 40px 20px;
     color: #fff;
     background: url("assets/hero.png") center / cover no-repeat;
     text-shadow: 0 2px 12px rgba(0,0,0,.35);
   }
-  h1 { font-size: clamp(30px, 5vw, 96px); line-height: 1.15; letter-spacing: -.02em; }
-  main p { font-size: clamp(20px, 3vw, 56px); font-weight: 600; margin-top: 3vw; }
+  h1 { font-size: clamp(30px, 5vw, 80px); line-height: 1.15; letter-spacing: -.02em; }
+  main p { font-size: clamp(20px, 3vw, 44px); font-weight: 600; margin-top: 40px; }
 
   /* FOOTER */
-  footer { position: relative; height: var(--lartesia); }
-  .deko { display: block; width: 100%; height: 100%; }
-  .domain {
-    position: absolute;
-    left: 50.1%;
-    top: 59%;
-    width: 10.8%;
-    height: 13.5%;
+  footer {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    height: var(--lartesia);
+    overflow: hidden;
   }
-  .domain span { display: none; }
+  footer img { display: block; height: var(--lartesia); width: auto; mix-blend-mode: multiply; }
+  footer .right { justify-self: end; }
+  .domain { font-size: 18px; }
 
   /* MOBILE DHE TABLET */
   @media (max-width: 900px) {
-    :root { --lartesia: 80px; }
+    :root { --lartesia: 70px; }
 
-    header { height: auto; min-height: var(--lartesia); padding: 16px 20px; }
+    header { padding: 12px 20px; }
     .logo { width: 130px; }
     .burger { display: block; font-size: 28px; cursor: pointer; }
     .toggle { display: block; position: absolute; opacity: 0; }
@@ -77,13 +82,9 @@
     .toggle:checked ~ nav { display: flex; flex-direction: column; gap: 18px; }
     .toggle:checked ~ .btn { display: block; }
 
-    main { aspect-ratio: auto; min-height: calc(100vh - 160px); }
-    main p { margin-top: 32px; }
-
-    footer { display: flex; align-items: center; justify-content: center; }
-    .deko { display: none; }
-    .domain { position: static; width: auto; height: auto; font-size: 16px; }
-    .domain span { display: inline; }
+    footer { display: flex; justify-content: center; }
+    footer img { display: none; }
+    .domain { font-size: 16px; }
   }
 </style>
 </head>
@@ -126,8 +127,9 @@
   </main>
 
   <footer>
-    <img class="deko" src="assets/footer.png" alt="devollsolar.com">
-    <a class="domain" href="https://devollsolar.com" aria-label="devollsolar.com"><span>devollsolar.com</span></a>
+    <img src="assets/mobile-left.png" alt="">
+    <a class="domain" href="https://devollsolar.com">devollsolar.com</a>
+    <img class="right" src="assets/mobile-right.png" alt="">
   </footer>
 
 </body>
