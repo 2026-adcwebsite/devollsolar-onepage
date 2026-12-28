@@ -2,35 +2,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Website</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html, body {
-      width: 100%;
-      min-height: 100%;
-      overflow-x: hidden;
-    }
-
-   img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-width: 100%;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devoll Solar | Coming soon</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f5f2eb;font-family:Inter,Arial,sans-serif;color:#3a5a4c}
+.page{position:relative;width:100%;aspect-ratio:1366/768;container-type:inline-size;overflow:hidden}
+.page>*,nav a{position:absolute}
+.photo{left:0;top:5.637cqw;width:100%;height:38.397cqw;object-fit:cover}
+svg{display:block;overflow:visible}
+nav a{top:2.489cqw;font-size:1.113cqw;line-height:1.464cqw;font-weight:600;color:#3a5a4c;text-decoration:none;white-space:nowrap}
+.btn{display:flex;align-items:center;justify-content:center;background:#fbcb4a;color:#3a5a4c;font-size:1.113cqw;font-weight:600;text-decoration:none}
+.btn:hover{background:#f5bd28} nav a:hover{color:#12a9c4}
+h1,.soon,.url{left:0;width:100%;text-align:center;white-space:nowrap;line-height:1}
+h1{top:19.839cqw;padding-right:0.439cqw;color:#fff;font-size:5.124cqw;font-weight:600;letter-spacing:-.033em}
+.soon{top:30.893cqw;padding-right:4.246cqw;color:#fff;font-size:3.148cqw;font-weight:600;letter-spacing:.005em}
+.url{top:50.073cqw;padding-left:11.054cqw;font-size:1.574cqw;color:#3a5a4c;text-decoration:none}
+.menu{display:none}
+@media (max-width:700px){
+ .page{display:flex;flex-direction:column;aspect-ratio:auto;height:auto;min-height:100vh;min-height:100svh;container-type:inline-size}
+ .page>*{position:static;flex:none}
+ nav,.page>.btn{display:none}
+ .page>.logo{width:140px!important;height:38px!important;margin:16px 20px}
+ .page>.menu{display:block;position:absolute;top:14px;right:16px;z-index:5}
+ .menu summary{list-style:none;cursor:pointer;width:44px;height:42px;font-size:26px;line-height:42px;text-align:center}
+ .menu summary::-webkit-details-marker{display:none}
+ .menu div{position:absolute;right:0;top:50px;width:220px;background:#f5f2eb;padding:8px;box-shadow:0 8px 24px #0003}
+ .menu a{display:block;padding:12px;color:#3a5a4c;font-weight:600;text-decoration:none}
+ .menu a:last-child{background:#fbcb4a;text-align:center}
+ .page>.photo{width:100%;height:auto;flex:1 0 440px;min-height:440px;object-fit:cover;filter:brightness(.65)}
+ .page>h1{position:absolute;top:170px;padding:0 24px;white-space:normal;font-size:clamp(34px,10cqw,56px);line-height:1.12;text-wrap:balance}
+ .page>.soon{position:absolute;top:390px;padding:0;font-size:22px}
+ .page>.url{padding:24px 0;font-size:18px}
+ .page>.deco{display:none}
+ .page>.deco:last-child{display:block;width:100%!important;height:24cqw!important}
 }
-  </style>
+</style>
 </head>
 <body>
+<main class="page">
+<img class="photo" alt="Aerial view of a solar park" src="bg.jpg">
 
-  <img src="images/website.png" alt="Website design">
+<svg class="logo" style="left:4.246cqw;top:1.318cqw;width:13.397cqw;height:3.660cqw" viewBox="58 18 183 50" role="img" aria-label="Devoll Solar">
+<g fill="none" stroke="#11a9c2" stroke-width="3.6">
+<path d="M59 22H73C90 22 90 45 73 45H59"/><path d="M98 22H120M98 33.5H120M98 45H120"/>
+<path d="M130 21L141 45M148 45L160 21"/><ellipse cx="180" cy="33.5" rx="13" ry="11.7"/>
+<path d="M204 21V37Q204 44 211 44H218M224 21V37Q224 44 231 44H239"/></g>
+<g fill="#11a9c2" font-size="12.5" font-weight="500" text-anchor="middle"><text x="101" y="68">S</text><text x="125" y="68">O</text><text x="149" y="68">L</text><text x="173" y="68">A</text><text x="197" y="68">R</text></g>
+</svg>
 
+<details class="menu"><summary aria-label="Menu">☰</summary><div><a href="#">Solutions</a><a href="#">Projects</a><a href="#">About</a><a href="#">Contact</a><a href="#">Careers</a><a href="#">Explore solutions</a></div></details>
+<nav aria-label="Main"><a href="#" style="left:35.139cqw">Solutions</a><a href="#" style="left:43.777cqw">Projects</a><a href="#" style="left:51.684cqw">About</a><a href="#" style="left:58.419cqw">Contact</a><a href="#" style="left:66.179cqw">Careers</a></nav>
+<a class="btn" href="#" style="left:82.650cqw;top:1.757cqw;width:13.324cqw;height:3.001cqw">Explore solutions</a>
+<h1>Powering the Next Generation of Energy</h1>
+<p class="soon">COMING SOON...</p>
+
+<svg class="deco" style="left:0.000cqw;top:35.139cqw;width:34.407cqw;height:21.083cqw;pointer-events:none" viewBox="0 480 470 288" aria-hidden="true">
+<path fill="#fccd4f" d="M95 715C90 665 120 615 180 612C235 608 272 640 289 672C270 710 240 742 175 742C135 744 108 732 95 715Z"/>
+<path fill="none" stroke="#a9b58c" stroke-width="1.5" d="M286 668Q310 630 352 624"/>
+<path fill="none" stroke="#5f7d45" stroke-width="3" stroke-linecap="round" d="M52 760C58 690 50 610 92 495M55 690L5 625M56 650L28 540"/>
+<g fill="#668447"><path transform="translate(72 545) rotate(-70)" d="M0 0C18.599999999999998 -17.360000000000003 44.64 -14.879999999999999 62 0C43.4 14.879999999999999 18.599999999999998 16.12 0 0Z"/><path transform="translate(64 575) rotate(-145)" d="M0 0C21.0 -19.6 50.4 -16.8 70 0C49.0 16.8 21.0 18.2 0 0Z"/><path transform="translate(68 582) rotate(-35)" d="M0 0C19.8 -18.48 47.519999999999996 -15.84 66 0C46.199999999999996 15.84 19.8 17.16 0 0Z"/><path transform="translate(58 628) rotate(-25)" d="M0 0C21.599999999999998 -20.160000000000004 51.839999999999996 -17.28 72 0C50.4 17.28 21.599999999999998 18.72 0 0Z"/><path transform="translate(56 668) rotate(-132)" d="M0 0C27.599999999999998 -25.76 66.24 -22.08 92 0C64.39999999999999 22.08 27.599999999999998 23.92 0 0Z"/><path transform="translate(58 705) rotate(-28)" d="M0 0C21.0 -19.6 50.4 -16.8 70 0C49.0 16.8 21.0 18.2 0 0Z"/><path transform="translate(54 715) rotate(-150)" d="M0 0C21.599999999999998 -20.160000000000004 51.839999999999996 -17.28 72 0C50.4 17.28 21.599999999999998 18.72 0 0Z"/><path transform="translate(54 735) rotate(-22)" d="M0 0C18.0 -16.8 43.199999999999996 -14.399999999999999 60 0C42.0 14.399999999999999 18.0 15.600000000000001 0 0Z"/><path transform="translate(92 540) rotate(-83)" d="M0 0C16.5 -15.400000000000002 39.6 -13.2 55 0C38.5 13.2 16.5 14.3 0 0Z"/><path transform="translate(30 590) rotate(-112)" d="M0 0C17.4 -16.240000000000002 41.76 -13.92 58 0C40.599999999999994 13.92 17.4 15.08 0 0Z"/><path transform="translate(52 668) rotate(-125)" d="M0 0C24.0 -22.400000000000002 57.599999999999994 -19.2 80 0C56.0 19.2 24.0 20.8 0 0Z"/></g>
+</svg>
+
+<svg class="deco" style="left:24.158cqw;top:47.950cqw;width:9.517cqw;height:6.223cqw" viewBox="330 655 130 85" aria-hidden="true">
+<circle cx="374" cy="697" r="37" fill="#1f4a3d"/>
+<path fill="none" stroke="#fff" stroke-width="1.6" d="M374 676C351 698 357 716 374 716S397 698 374 676ZM374 686V721M374 704L366 697M374 710L383 701"/>
+<path stroke="#7d9186" stroke-width="1.5" d="M443.5 661V734"/>
+</svg>
+
+<a class="url" href="https://devollsolar.com">devollsolar.com</a>
+
+<svg class="deco" style="left:64.422cqw;top:47.584cqw;width:35.578cqw;height:8.638cqw;pointer-events:none" viewBox="880 650 486 118" aria-hidden="true">
+<g fill="none" stroke="#b9bfa8" stroke-width="1"><path d="M885 702C960 650 1030 668 1110 700S1260 705 1330 672"/><path d="M891 716C965 666 1030 682 1110 711S1260 714 1330 685"/><path d="M897 730C970 682 1030 696 1110 722S1260 723 1330 698"/><path d="M903 744C975 698 1030 710 1110 733S1260 732 1330 711"/><path d="M909 758C980 714 1030 724 1110 744S1260 741 1330 724"/></g>
+<g fill="none" stroke="#7f9270" stroke-width="1.3">
+<path d="M1171 667C1160 668 1158 678 1154 682C1146 690 1150 700 1158 704C1162 716 1182 716 1185 704C1195 698 1194 688 1188 682C1186 672 1180 667 1171 667ZM1171 680V737M1171 705L1163 697M1171 716L1180 707"/>
+<path d="M1213 722H1278L1252 753H1185ZM1204 732H1269M1195 743H1261M1229 722L1202 753M1245 722L1219 753M1261 722L1235 753"/></g>
+</svg>
+</main>
 </body>
 </html>
-
