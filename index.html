@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devoll Solar | Coming Soon</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Inter, Arial, sans-serif; background: rgb(245,240,233); color: #3d5a4c; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+  a { color: inherit; text-decoration: none; }
+
+  header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 22px 5%; font-weight: 600; }
+  .logo { width: 180px; }
+  .logo svg { display: block; width: 100%; }
+  nav { display: flex; gap: clamp(20px, 3.5vw, 60px); }
+  nav a:hover { color: #12a9c4; }
+  .btn { background: #fbcb4e; padding: 14px 30px; }
+  .toggle, .burger { display: none; }
+
+  main { flex: 1; min-height: 460px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 40px 20px; color: #fff; background: url(assets/hero.jpg) center / cover; text-shadow: 0 2px 12px rgba(0,0,0,.35); }
+  h1 { font-size: clamp(36px, 5vw, 80px); line-height: 1.15; letter-spacing: -.02em; }
+  main p { font-size: clamp(22px, 3vw, 44px); font-weight: 600; margin-top: 48px; }
+
+  @media (max-width: 900px) {
+    header { padding: 16px 20px; }
+    .logo { width: 130px; }
+    .burger { display: block; font-size: 28px; cursor: pointer; }
+    .toggle { display: block; position: absolute; opacity: 0; }
+    .toggle:focus-visible + .burger { outline: 2px solid #1f4a3a; }
+    nav, .btn { display: none; width: 100%; text-align: center; }
+    .toggle:checked ~ nav { display: flex; flex-direction: column; gap: 18px; }
+    .toggle:checked ~ .btn { display: block; }
+  }
+  footer { position: relative; }
+  footer img { display: block; width: 100%; height: auto; }
+  footer a { position: absolute; left: 50.1%; top: 59%; width: 10.8%; height: 13.5%; }
+  @media (min-width: 901px) {
+    main { flex: none; min-height: 0; aspect-ratio: 1366 / 450; padding: 0 20px; }
+  }
+  footer .m-left, footer .m-right, footer span { display: none; }
+  @media (max-width: 900px) {
+    main { min-height: 380px; }
+    footer { padding-bottom: env(safe-area-inset-bottom, 0px); }
+    footer .wide { display: none; }
+    footer .m-left { display: block; width: 100%; max-width: 560px; margin: 0 auto; }
+    footer .m-right { display: block; width: 90%; max-width: 500px; margin: 0 0 0 auto; }
+    footer a { position: static; display: block; width: auto; height: auto; text-align: center; padding: 18px; font-size: 18px; }
+    footer span { display: inline; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#" aria-label="Devoll Solar"><svg viewBox="0 0 182 50"><g fill="none" stroke="#12a9c4" stroke-width="4"><path d="M1 3H14C22 3 27 7 27 14S22 25 14 25H1M39 3H63M39 14H63M39 25H63M70 1L82 26L94 1M136 1V19Q136 25 142 25H151M161 1V19Q161 25 167 25H181"/><circle cx="112" cy="14" r="12"/></g><g fill="#12a9c4" font-size="12" font-weight="600" text-anchor="middle"><text x="43" y="48">S</text><text x="67" y="48">O</text><text x="91" y="48">L</text><text x="115" y="48">A</text><text x="138" y="48">R</text></g></svg></a>
+    <input class="toggle" type="checkbox" id="menu" aria-label="Menu">
+    <label class="burger" for="menu">&#9776;</label>
+    <nav>
+      <a href="#">Solutions</a>
+      <a href="#">Projects</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Careers</a>
+    </nav>
+    <a class="btn" href="#">Explore solutions</a>
+  </header>
+
+  <main>
+    <h1>Powering the Next Generation of Energy</h1>
+    <p>COMING SOON...</p>
+  </main>
+
+  <footer>
+    <img class="wide" src="assets/footer.png" alt="devollsolar.com">
+    <img class="m-left" src="assets/mobile-left.png" alt="">
+    <img class="m-right" src="assets/mobile-right.png" alt="">
+    <a href="https://devollsolar.com" aria-label="devollsolar.com"><span>devollsolar.com</span></a>
+  </footer>
+</body>
+</html>
