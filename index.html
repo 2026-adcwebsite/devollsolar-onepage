@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devoll Solar | Coming Soon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #f5f2eb;
+  --green: #3a5a4c;
+  --yellow: #fbcb4a;
+  --cyan: #11a9c2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  font-family: Inter, Arial, sans-serif;
+  color: var(--green);
+}
+
+.page {
+  position: relative;
+  width: 100%;
+  max-width: 1600px;
+  margin: auto;
+  aspect-ratio: 1366 / 768;
+  container-type: inline-size;
+  overflow: hidden;
+}
+
+.photo {
+  position: absolute;
+  left: 0;
+  top: 5.637cqw;
+  width: 100%;
+  height: 38.397cqw;
+  object-fit: cover;
+  object-position: center;
+}
+
+svg {
+  display: block;
+  overflow: visible;
+}
+
+.logo {
+  position: absolute;
+  left: 4.246cqw;
+  top: 1.318cqw;
+  width: 13.397cqw;
+  height: 3.660cqw;
+}
+
+nav {
+  position: absolute;
+  inset: 0;
+}
+
+nav a {
+  position: absolute;
+  top: 2.489cqw;
+  font-size: 1.113cqw;
+  line-height: 1.464cqw;
+  font-weight: 600;
+  color: var(--green);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  color: var(--cyan);
+}
+
+.btn {
+  position: absolute;
+  left: 82.650cqw;
+  top: 1.757cqw;
+  width: 13.324cqw;
+  height: 3.001cqw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--yellow);
+  color: var(--green);
+  font-size: 1.113cqw;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #f5bd28;
+}
+
+h1,
+.soon,
+.url {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  top: 19.5cqw;
+  padding: 0 3cqw;
+  color: white;
+  font-size: 4.7cqw;
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -.033em;
+  white-space: normal;
+}
+
+.soon {
+  top: 31.5cqw;
+  padding: 0 20px;
+  color: white;
+  font-size: 3.1cqw;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: .005em;
+}
+
+.url {
+  top: 50.073cqw;
+  padding-left: 11.054cqw;
+  font-size: 1.574cqw;
+  color: var(--green);
+  text-decoration: none;
+}
+
+/* Desktop decorative illustrations */
+
+.deco {
+  position: absolute;
+  pointer-events: none;
+}
+
+.deco-one {
+  left: 0;
+  top: 35.139cqw;
+  width: 34.407cqw;
+  height: 21.083cqw;
+}
+
+.deco-two {
+  left: 24.158cqw;
+  top: 47.950cqw;
+  width: 9.517cqw;
+  height: 6.223cqw;
+}
+
+.deco-three {
+  left: 64.422cqw;
+  top: 47.584cqw;
+  width: 35.578cqw;
+  height: 8.638cqw;
+}
+
+/* Mobile menu */
+
+.menu {
+  display: none;
+}
+
+
+
+/* =========================
+   MOBILE VERSION
+========================= */
+@media (max-width: 900px) {
+  .page {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 68px clamp(360px, 62svh, 620px) auto 110px;
+    aspect-ratio: auto;
+    background: #fff;
+  }
+
+  /* HEADER */
+  .logo {
+    grid-area: 1 / 1;
+    position: static;
+    align-self: center;
+    width: 125px;
+    height: 36px;
+    margin-left: 18px;
+  }
+
+  nav, .btn { display: none; }
+
+  .menu {
+    display: block;
+    position: absolute;
+    top: 13px;
+    right: 14px;
+    z-index: 20;
+  }
+
+  .menu summary {
+    list-style: none;
+    cursor: pointer;
+    width: 44px;
+    height: 42px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+  }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu summary span {
+    width: 26px;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--green);
+  }
+
+  .menu-panel {
+    position: fixed;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    padding: 8px 18px 18px;
+    box-shadow: 0 10px 24px rgba(0,0,0,.15);
+  }
+  .menu-panel a {
+    display: block;
+    padding: 14px 4px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--green);
+    text-decoration: none;
+  }
+  .menu-panel a:hover { color: var(--cyan); }
+  .menu-panel a:last-child {
+    margin-top: 8px;
+    text-align: center;
+    background: var(--yellow);
+  }
+  .menu-panel a:last-child:hover { background: #f5bd28; color: var(--green); }
+
+  /* FOTO */
+  .photo {
+    grid-area: 2 / 1;
+    position: static;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+  }
+
+  /* COMING SOON brenda fotos */
+  .soon {
+    grid-area: 2 / 1;
+    position: relative;
+    top: auto;
+    align-self: center;
+    z-index: 2;
+    font-size: clamp(28px, 8vw, 52px);
+    text-shadow: 0 2px 12px rgba(0,0,0,.55);
+  }
+
+  /* SLOGANI ne shiritin e bardhe */
+  h1 {
+    grid-area: 3 / 1;
+    position: static;
+    padding: 28px 24px;
+    color: var(--green);
+    font-size: clamp(26px, 7vw, 44px);
+    text-wrap: balance;
+  }
+
+  /* FOOTER */
+  .page::before {
+    content: "";
+    grid-area: 4 / 1;
+    background: var(--bg);
+  }
+  .deco-one, .deco-two { display: none; }
+  .deco-three {
+    grid-area: 4 / 1;
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 52%;
+    height: auto;
+    justify-self: end;
+    align-self: end;
+    margin-bottom: 8px;
+  }
+  .url {
+    grid-area: 4 / 1;
+    position: relative;
+    top: auto;
+    width: max-content;
+    align-self: center;
+    justify-self: start;
+    padding: 0;
+    margin-left: 18px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 900px) {
+  .page {
+    grid-template-rows: 68px clamp(360px, 62svh, 620px) auto auto;
+    min-height: 0;
+  }
+
+  h1 { padding: 24px 24px 6px; }
+
+  .page::before { display: none; }
+
+  /* majtas: devollsolar.com */
+  .url {
+    grid-area: 4 / 1;
+    align-self: center;
+    justify-self: start;
+    margin: 0 0 0 18px;
+  }
+
+  /* djathtas: vizatimi, ne te njejtin rresht */
+  .deco-three {
+    grid-area: 4 / 1;
+    align-self: center;
+    justify-self: end;
+    width: 50%;
+    margin: 0 8px 12px 0;
+  }
+}
+@media (max-width: 900px) {
+  .menu-panel {
+    left: auto;
+    right: 12px;
+    width: 210px;
+  }
+}
+@media (max-width: 900px) {
+  .page {
+    grid-template-rows:
+      68px
+      minmax(clamp(180px, 31svh, 310px), auto)
+      minmax(clamp(180px, 31svh, 310px), auto)
+      auto;
+  }
+
+  /* fota mbulon te dy rreshtat */
+  .photo { grid-area: 2 / 1 / 4 / 1; }
+
+  /* slogani brenda fotos */
+  h1 {
+    grid-area: 2 / 1;
+    position: relative;
+    top: auto;
+    z-index: 2;
+    align-self: end;
+    padding: 30px 24px 14px;
+    color: #fff;
+    font-size: clamp(30px, 8.5vw, 52px);
+    text-shadow: 0 2px 14px rgba(0,0,0,.6);
+  }
+
+  /* coming soon poshte tij */
+  .soon {
+    grid-area: 3 / 1;
+    align-self: start;
+    padding: 14px 20px 30px;
+    font-size: clamp(22px, 6vw, 36px);
+  }
+}
+@media (max-width: 900px) {
+  h1, .soon {
+    transform: translateY(30px);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+<img class="photo" alt="Aerial view of a solar park" src="bg.jpg">
+
+<!-- LOGO -->
+<svg class="logo" viewBox="58 18 183 50" role="img" aria-label="Devoll Solar">
+<g fill="none" stroke="#11a9c2" stroke-width="3.6">
+<path d="M59 22H73C90 22 90 45 73 45H59"/>
+<path d="M98 22H120M98 33.5H120M98 45H120"/>
+<path d="M130 21L141 45M148 45L160 21"/>
+<ellipse cx="180" cy="33.5" rx="13" ry="11.7"/>
+<path d="M204 21V37Q204 44 211 44H218M224 21V37Q224 44 231 44H239"/>
+</g>
+<g fill="#11a9c2" font-size="12.5" font-weight="500" text-anchor="middle">
+<text x="101" y="68">S</text>
+<text x="125" y="68">O</text>
+<text x="149" y="68">L</text>
+<text x="173" y="68">A</text>
+<text x="197" y="68">R</text>
+</g>
+</svg>
+
+<!-- MOBILE MENU -->
+<details class="menu">
+<summary aria-label="Open menu">
+<span></span>
+<span></span>
+<span></span>
+</summary>
+
+<div class="menu-panel">
+<a href="#">Solutions</a>
+<a href="#">Projects</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+<a href="#">Careers</a>
+<a href="#">Explore solutions</a>
+</div>
+</details>
+
+<!-- DESKTOP MENU -->
+<nav aria-label="Main">
+<a href="#" style="left:35.139cqw">Solutions</a>
+<a href="#" style="left:43.777cqw">Projects</a>
+<a href="#" style="left:51.684cqw">About</a>
+<a href="#" style="left:58.419cqw">Contact</a>
+<a href="#" style="left:66.179cqw">Careers</a>
+</nav>
+
+<a class="btn" href="#">Explore solutions</a>
+
+<!-- MAIN TEXT -->
+<h1>Powering the Next Generation of Energy</h1>
+<p class="soon">COMING SOON...</p>
+
+<!-- FOOTER ILLUSTRATION 1 -->
+<svg class="deco deco-one" viewBox="0 480 470 288" aria-hidden="true">
+<path fill="#fccd4f" d="M95 715C90 665 120 615 180 612C235 608 272 640 289 672C270 710 240 742 175 742C135 744 108 732 95 715Z"/>
+<path fill="none" stroke="#a9b58c" stroke-width="1.5" d="M286 668Q310 630 352 624"/>
+<path fill="none" stroke="#5f7d45" stroke-width="3" stroke-linecap="round" d="M52 760C58 690 50 610 92 495M55 690L5 625M56 650L28 540"/>
+<g fill="#668447">
+<path transform="translate(72 545) rotate(-70)" d="M0 0C18 -17 44 -15 62 0C43 15 19 16 0 0Z"/>
+<path transform="translate(64 575) rotate(-145)" d="M0 0C21 -20 50 -17 70 0C49 17 21 18 0 0Z"/>
+<path transform="translate(68 582) rotate(-35)" d="M0 0C20 -18 48 -16 66 0C46 16 20 17 0 0Z"/>
+<path transform="translate(58 628) rotate(-25)" d="M0 0C22 -20 52 -17 72 0C50 17 22 19 0 0Z"/>
+<path transform="translate(56 668) rotate(-132)" d="M0 0C28 -26 66 -22 92 0C64 22 28 24 0 0Z"/>
+<path transform="translate(58 705) rotate(-28)" d="M0 0C21 -20 50 -17 70 0C49 17 21 18 0 0Z"/>
+<path transform="translate(54 715) rotate(-150)" d="M0 0C22 -20 52 -17 72 0C50 17 22 19 0 0Z"/>
+<path transform="translate(54 735) rotate(-22)" d="M0 0C18 -17 43 -14 60 0C42 14 18 16 0 0Z"/>
+<path transform="translate(92 540) rotate(-83)" d="M0 0C17 -15 40 -13 55 0C39 13 17 14 0 0Z"/>
+<path transform="translate(30 590) rotate(-112)" d="M0 0C17 -16 42 -14 58 0C41 14 17 15 0 0Z"/>
+<path transform="translate(52 668) rotate(-125)" d="M0 0C24 -22 58 -19 80 0C56 19 24 21 0 0Z"/>
+</g>
+</svg>
+
+<!-- FOOTER ILLUSTRATION 2 -->
+<svg class="deco deco-two" viewBox="330 655 130 85" aria-hidden="true">
+<circle cx="374" cy="697" r="37" fill="#1f4a3d"/>
+<path fill="none" stroke="#fff" stroke-width="1.6" d="M374 676C351 698 357 716 374 716S397 698 374 676ZM374 686V721M374 704L366 697M374 710L383 701"/>
+<path stroke="#7d9186" stroke-width="1.5" d="M443.5 661V734"/>
+</svg>
+
+<!-- FOOTER ILLUSTRATION 3 -->
+<svg class="deco deco-three" viewBox="880 650 486 118" aria-hidden="true">
+<g fill="none" stroke="#b9bfa8" stroke-width="1">
+<path d="M885 702C960 650 1030 668 1110 700S1260 705 1330 672"/>
+<path d="M891 716C965 666 1030 682 1110 711S1260 714 1330 685"/>
+<path d="M897 730C970 682 1030 696 1110 722S1260 723 1330 698"/>
+<path d="M903 744C975 698 1030 710 1110 733S1260 732 1330 711"/>
+<path d="M909 758C980 714 1030 724 1110 744S1260 741 1330 724"/>
+</g>
+<g fill="none" stroke="#7f9270" stroke-width="1.3">
+<path d="M1171 667C1160 668 1158 678 1154 682C1146 690 1150 700 1158 704C1162 716 1182 716 1185 704C1195 698 1194 688 1188 682C1186 672 1180 667 1171 667ZM1171 680V737M1171 705L1163 697M1171 716L1180 707"/>
+<path d="M1213 722H1278L1252 753H1185ZM1204 732H1269M1195 743H1261M1229 722L1202 753M1245 722L1219 753M1261 722L1235 753"/>
+</g>
+</svg>
+
+<a class="url" href="https://devollsolar.com">devollsolar.com</a>
+
+</main>
+
+</body>
+</html>
+
