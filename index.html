@@ -401,7 +401,33 @@ h1 {
     contain: size;              /* fota nuk e cakton vete lartesine */
   }
 }
+@media (min-width: 901px) {
+  :root { --u: min(1vw, 1.778vh); }
 
+  .page { max-width: none; aspect-ratio: auto; height: 100vh; }
+
+  .logo { left: 4.25vw; top: calc(1.32 * var(--u)); width: calc(13.4 * var(--u)); height: calc(3.66 * var(--u)); }
+
+  nav a { top: calc(2.49 * var(--u)); font-size: calc(1.11 * var(--u)); line-height: calc(1.46 * var(--u)); }
+  nav a:nth-child(1) { left: calc(50% - 14.86 * var(--u)) !important; }
+  nav a:nth-child(2) { left: calc(50% - 6.22 * var(--u)) !important; }
+  nav a:nth-child(3) { left: calc(50% + 1.68 * var(--u)) !important; }
+  nav a:nth-child(4) { left: calc(50% + 8.42 * var(--u)) !important; }
+  nav a:nth-child(5) { left: calc(50% + 16.18 * var(--u)) !important; }
+
+  .btn { left: auto; right: 4vw; top: calc(1.76 * var(--u)); width: calc(13.32 * var(--u)); height: calc(3 * var(--u)); font-size: calc(1.11 * var(--u)); }
+
+  .photo { top: calc(5.64 * var(--u)); height: calc(100% - 17.83 * var(--u)); }
+
+  h1, .soon { transform: translateY(-50%); }
+  h1 { top: calc(5.64 * var(--u) + (100% - 17.83 * var(--u)) * .44); font-size: calc(4.7 * var(--u)); }
+  .soon { top: calc(5.64 * var(--u) + (100% - 17.83 * var(--u)) * .70); font-size: calc(3.1 * var(--u)); }
+
+  .deco-one { top: auto; bottom: 0; width: calc(34.41 * var(--u)); height: calc(21.08 * var(--u)); }
+  .deco-two { top: auto; bottom: calc(2.05 * var(--u)); left: calc(24.16 * var(--u)); width: calc(9.52 * var(--u)); height: calc(6.22 * var(--u)); }
+  .deco-three { top: auto; left: auto; right: 0; bottom: 0; width: calc(35.58 * var(--u)); height: calc(8.64 * var(--u)); }
+  .url { top: auto; bottom: calc(4.25 * var(--u)); font-size: calc(1.57 * var(--u)); padding-left: calc(11.05 * var(--u)); }
+}
 </style>
 </head>
 
