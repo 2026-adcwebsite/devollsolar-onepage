@@ -401,6 +401,7 @@ h1 {
     contain: size;              /* fota nuk e cakton vete lartesine */
   }
 }
+
 </style>
 </head>
 
@@ -408,7 +409,10 @@ h1 {
 
 <main class="page">
 
-<img class="photo" alt="Aerial view of a solar park" src="bg.jpg">
+<picture style="display:contents">
+  <source media="(max-width: 900px)" srcset="bg-mobile.jpg">
+  <img class="photo" alt="Aerial view of a solar park" src="bg.jpg">
+</picture>
 
 <!-- LOGO -->
 <svg class="logo" viewBox="58 18 183 50" role="img" aria-label="Devoll Solar">
